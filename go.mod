@@ -14,7 +14,7 @@ require (
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.21 // indirect
+	webtyp.com/crud v0.0.22 // indirect
 	webtyp.com/ddl v0.0.59 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/dom v0.13.34 // indirect
