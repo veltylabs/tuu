@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	github.com/veltylabs/payment_manager v0.4.66
-	webtyp.com/fetch v0.1.30
+	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.26
@@ -21,6 +21,7 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.15 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
+	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.1 // indirect
 	webtyp.com/input v0.2.4 // indirect
 	webtyp.com/lang v0.1.24 // indirect
