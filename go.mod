@@ -1,13 +1,13 @@
 module github.com/veltylabs/tuu
 
-go 1.26.8
+go 1.27.4
 
 require (
-	github.com/veltylabs/payment_manager v0.4.66
+	github.com/veltylabs/payment_manager v0.4.76
 	webtyp.com/fetch v0.1.34
-	webtyp.com/fmt v1.0.4
+	webtyp.com/fmt v1.0.5
 	webtyp.com/json v0.5.40
-	webtyp.com/model v0.2.26
+	webtyp.com/model v0.2.29
 	webtyp.com/money v0.2.0
 )
 
