@@ -7,7 +7,7 @@ require (
 	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.5
 	webtyp.com/json v0.5.40
-	webtyp.com/model v0.2.33
+	webtyp.com/model v0.2.34
 	webtyp.com/money v0.2.0
 )
 
