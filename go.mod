@@ -3,19 +3,19 @@ module github.com/veltylabs/tuu
 go 1.27.4
 
 require (
-	github.com/veltylabs/payment_manager v0.4.154
+	github.com/veltylabs/payment_manager v0.4.155
 	webtyp.com/fetch v0.1.36
 	webtyp.com/fmt v1.0.6
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.3.2
-	webtyp.com/money v0.2.16
+	webtyp.com/money v0.2.17
 )
 
 require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/country v0.0.10 // indirect
-	webtyp.com/crud v0.1.2 // indirect
+	webtyp.com/crud v0.1.3 // indirect
 	webtyp.com/ddl v0.0.70 // indirect
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/document v0.0.7 // indirect
@@ -29,11 +29,11 @@ require (
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/lang v0.1.30 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/orm v0.13.0 // indirect
-	webtyp.com/router v0.5.32 // indirect
-	webtyp.com/securityevent v0.0.16 // indirect
+	webtyp.com/orm v0.13.1 // indirect
+	webtyp.com/router v0.5.33 // indirect
+	webtyp.com/securityevent v0.0.17 // indirect
 	webtyp.com/storage v0.3.0 // indirect
-	webtyp.com/time v0.7.0 // indirect
-	webtyp.com/unixid v0.3.9 // indirect
-	webtyp.com/view v0.7.3 // indirect
+	webtyp.com/time v0.7.1 // indirect
+	webtyp.com/unixid v0.3.10 // indirect
+	webtyp.com/view v0.7.4 // indirect
 )
